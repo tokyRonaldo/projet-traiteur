@@ -10,6 +10,6 @@ echo "=================================="
 echo "Lancement des seeders Laravel"
 echo "=================================="
 
-php artisan db:seed --force
+# php artisan db:seed --force
 
 exec /usr/bin/supervisord -n -c /etc/supervisord.conf
